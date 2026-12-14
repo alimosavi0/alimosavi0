@@ -13,7 +13,7 @@ I hold a bachelor's degree in accounting from **Islamic Azad University, Arak Br
 
 ### [Manufacturing Accounting Simulation](https://github.com/alimosavi0/manufacturing-accounting-simulation)
 
-A three-month accounting close for a fictional manufacturer. The project follows transactions from source records through journal entries, batch costing, bank reconciliation, and financial statements. The management memo explains why March sales rose while cash fell.
+A three-month accounting close simulation set at a manufacturing company in Arak, Iran. The project follows transactions from source records through journal entries, batch costing, bank reconciliation, and financial statements. The management memo explains why March sales rose while cash fell.
 
 ### [Retail Sales Reconciliation](https://github.com/alimosavi0/retail-sales-reconciliation)
 
